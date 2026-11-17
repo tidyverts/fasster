@@ -2,6 +2,13 @@ url: https://fasster.tidyverts.org
 
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The fasster hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   params:
     bootswatch: cosmo
   includes:
