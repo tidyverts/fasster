@@ -2,17 +2,20 @@
 
 ## fasster (development version)
 
-### New features
+## fasster 0.2.0
 
-- **FASSTER model implementation**: Fast Additive Switching of
-  Seasonality, Trend and Exogenous Regressors (FASSTER) is a state space
-  model designed for forecasting time series with multiple seasonal
-  patterns. The model extends traditional state space models by
-  introducing a switching component to the measurement equation,
-  enabling flexible modeling of complex seasonal patterns, time-varying
-  effects, and multiple seasonalities.
+CRAN release: 2026-01-31
 
-- **Model specification**: Flexible formula interface supporting:
+Fast Additive Switching of Seasonality, Trend and Exogenous Regressors
+(FASSTER) is a state space model designed for forecasting time series
+with multiple seasonal patterns. The model extends traditional state
+space models by introducing a switching component to the measurement
+equation, enabling flexible modeling of complex seasonal patterns, and
+time series dynamics with rapid structural changes.
+
+- FASSTER model implementation:
+
+- Model specification: Flexible formula interface supporting:
 
   - `trend()` for polynomial trends
   - `season()` for seasonal factors
@@ -22,7 +25,7 @@
   - `%S%` switching operator for group-specific model structures
   - `%?%` conditional operator for time-varying components
 
-- **Model methods**: Full integration with the fable framework:
+- Model methods: Full integration with the fable framework:
 
   - [`fitted()`](https://rdrr.io/r/stats/fitted.values.html) and
     [`residuals()`](https://rdrr.io/r/stats/residuals.html) for model
@@ -46,6 +49,6 @@
   - [`stream()`](https://fabletools.tidyverts.org/reference/stream.html)
     for extending models with new observations
 
-- **Heuristic estimation**: Model parameters are estimated using a
-  heuristic approach based on filtering and smoothing to obtain initial
-  state parameters and variance estimates.
+- Heuristic estimation: Model parameters are estimated using a heuristic
+  approach based on filtering and smoothing to obtain initial state
+  parameters and variance estimates.

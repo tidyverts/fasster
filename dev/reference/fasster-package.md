@@ -13,6 +13,8 @@ Useful links:
 
 - <https://github.com/tidyverts/fasster>
 
+- <https://fasster.tidyverts.org/>
+
 - Report bugs at <https://github.com/tidyverts/fasster/issues>
 
 ## Author
