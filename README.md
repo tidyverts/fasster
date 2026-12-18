@@ -1,6 +1,6 @@
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# fasster <a href="https://fasster.tidyverts.org"><img src="man/figures/logo.png" align="right" height="139" alt="fasster website" /></a>
+# fasster <a href="https://fasster.tidyverts.org"><img src="man/figures/logo.svg" align="right" height="139" style="height: 139px; width: auto;" alt="fasster website" /></a>
 
 <!-- badges: start -->
 
